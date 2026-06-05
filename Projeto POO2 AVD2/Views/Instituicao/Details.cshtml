@@ -1,0 +1,29 @@
+﻿@model Academico.Models.Instituicao
+
+@{
+    ViewData["Title"] = "Detalhes da Instituição";
+}
+
+<h1>Detalhes da Instituição</h1>
+
+<hr />
+
+<dl class="row">
+
+    <dt class="col-sm-3">Nome</dt>
+    <dd class="col-sm-9">@Model.Nome</dd>
+
+    <dt class="col-sm-3">Endereço</dt>
+    <dd class="col-sm-9">@Model.Endereco</dd>
+
+</dl>
+
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.InstituicaoID" class="btn btn-primary">
+        Editar
+    </a>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Voltar
+    </a>
+</div>
